@@ -41,7 +41,7 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 - [Web Scraping](#web-scraping)
 - [Email](#email)
 
-**Database & Storage**
+**Database & Storage**پقتنقن
 
 - [ORM](#orm)
 - [Database Drivers](#database-drivers)
